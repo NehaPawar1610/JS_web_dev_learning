@@ -1,0 +1,1 @@
+console.log("Yes we done linking of Js and html file")
