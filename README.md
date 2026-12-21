@@ -19,12 +19,19 @@ age is variable and 23 is value
 **Data Types in JS**
 Unlike C, C++, java the Js automaticlly detect the type of varialbel do not require to mention type explicitly
 Number
+
 Boolean
+
 String
+
 Undefined
+
 Null
+
 BigInt
+
 Symbol
+
 Use Typeof to see data type of any variable
 
 Boolean:
@@ -33,6 +40,7 @@ Shows true or false values(in lowercase)
 String:
 String are text or sequence of characters including space in single or double quotes
 can also create empty string with space and without space
+
 e.g.,
 let str=" ";
 let str1="";
@@ -45,6 +53,7 @@ name[1]
 result:e
 name.length
 result:4
+
 Concatenation:
 Adding strings together, use + sign
 If we do concatenation with number then that number will be string type
@@ -94,10 +103,15 @@ a and b are Operands
 +is operator
 
 Addition: +
+
 Subtraction: -
+
 Multiplication: *
+
 Division: /
+
 Modulo: %
+
 Exponentiation(power operator): **
 
 
@@ -105,10 +119,13 @@ Exponentiation(power operator): **
 This is the general order of solving an expression
 (In below table precedence are in high-to-low)
  
-Precedence	Operator
+
 1       	( ) Circle bracket
+
 2	        ** Exponentiation(solve expression in right to left)
+
 3         	*,/,%(solve expression in left to right)
+
 4	        +,- (solve expression in left to right)
 
  e.g: 7/1*4
@@ -131,12 +148,14 @@ Increment ++ (var+=1)
 Decrement -- (var-=1)
 
 Pre-increment(Change, then use)
-++var
+
 e.g., 1:
+++var
 >let age=10;
 >let newAge= ++age;
 here, First age will increment(Change) i.e. a=11
 then value of age will be assign to newAge(Use) i.e. newAge=11
+>
 e.g., 2:
 > let age=5
 > ++age(Directly printing (++age))
@@ -147,11 +166,14 @@ Increment then display(Change, then use)
 
 
 Post-increment(Use, then change)
+
+e.g., 1:
 var++
 >let age=10;
 >let newAge= age++;
 here, First value of age will be assigned to newAge(Use) i.e. newAge=10
 then age will increment(Change) i.e. a=11
+
 e.g., 2:
 >let age=5
 >age++(Directly printing (age++))
@@ -165,7 +187,6 @@ Display then increment(Use, then change)
 Comparison Operators
 Comparison operators used to compare 2 values
 output is in Boolean type
-
 
 > Greater than
 >=	Greater than or Equal to
