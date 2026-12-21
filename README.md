@@ -2,21 +2,21 @@
 This repo contains all codes that are done during learning JavaScript
 using VS Code + Live Server
 
-JavaScript :
+# JavaScript :
 Make website Functional , Programming language
 We can use console for JS codes(Console: Go to inspect, Clear console : CTRL+L)
 JS uses REPL concept: Read-Evaluate-Print-loop
 Variable: Name of a storage location or container
 
 
-Variable:
+**Variable:**
 Simply the name of a storage location
 variable have value and a address
 e.g., age=23
 here,
 age is variable and 23 is value
 
-Data Types in JS
+**Data Types in JS**
 Unlike C, C++, java the Js automaticlly detect the type of varialbel do not require to mention type explicitly
 Number
 Boolean
@@ -52,7 +52,6 @@ e.g.,
 "hello"+1
 result:'hello1'
 
-
 Numbers:
 Integers both positive and negative(45,-50)
 Floating number (4.6, -8.9)
@@ -87,11 +86,8 @@ e.g.,
 result: null
 
 
-
-Operations in JS
-
-Arithmetic Operation
- 
+**Operations in JS** 
+Arithmetic Operation: 
 a+b
 here ,
 a and b are Operands
@@ -105,15 +101,15 @@ Modulo: %
 Exponentiation(power operator): **
 
 
-Operator Precedence:
+**Operator Precedence:**
 This is the general order of solving an expression
 (In below table precedence are in high-to-low)
  
 Precedence	Operator
-1	( ) Circle bracket
-2	** Exponentiation(solve expression in right to left)
-3	*,/,%(solve expression in left to right)
-4	+,- (solve expression in left to right)
+1       	( ) Circle bracket
+2	        ** Exponentiation(solve expression in right to left)
+3         	*,/,%(solve expression in left to right)
+4	        +,- (solve expression in left to right)
 
  e.g: 7/1*4
          Both have same precedence so go from Left to Right
@@ -123,12 +119,12 @@ Precedence	Operator
 Comments in JS:
 //
 
-Assignment Operators:
-=
+Assignment operator
 +=
 -=
 *=
 /=
+
 
 Unary Operator:
 Increment ++ (var+=1)
@@ -170,8 +166,8 @@ Comparison Operators
 Comparison operators used to compare 2 values
 output is in Boolean type
 
-Operator	Meaning
->	Greater than
+
+> Greater than
 >=	Greater than or Equal to
 <	Less than
 <=	Less than or Equal to
