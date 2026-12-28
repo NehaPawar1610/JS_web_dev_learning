@@ -42,23 +42,23 @@ String are text or sequence of characters including space in single or double qu
 can also create empty string with space and without space
 
 e.g.,
-let str=" ";
-let str1="";
+>let str=" ";
+>let str1="";
 String Indices:
 Each character in string got a position starting from 0(0 based indexing), space also got a position
 We can access a particular character using indexing
 e.g.,
-let name="neha"
-name[1]
+>let name="neha"
+>name[1]
 result:e
-name.length
+>name.length
 result:4
 
 Concatenation:
 Adding strings together, use + sign
 If we do concatenation with number then that number will be string type
 e.g.,
-"hello"+1
+>"hello"+1
 result:'hello1'
 
 Numbers:
@@ -150,7 +150,7 @@ Decrement -- (var-=1)
 Pre-increment(Change, then use)
 
 e.g., 1:
-++var
+>++var
 >let age=10;
 >let newAge= ++age;
 here, First age will increment(Change) i.e. a=11
@@ -168,7 +168,7 @@ Increment then display(Change, then use)
 Post-increment(Use, then change)
 
 e.g., 1:
-var++
+>var++
 >let age=10;
 >let newAge= age++;
 here, First value of age will be assigned to newAge(Use) i.e. newAge=10
@@ -202,8 +202,10 @@ e.g.,  (on console)
 
 We use triple equal to compare type as well as value
 e.g.,
-5==='5' : false
+>5==='5' 
+: false
 
 Character comparison is done by there Unicode
-'a'=='A' :false
+>'a'=='A'
+:false
 JS Unicode of 'A':41 , 'a':61
